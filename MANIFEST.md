@@ -4,7 +4,7 @@
 
 | 檔案 | 最後成功 (UTC) | 最後嘗試 (UTC) | HTTP | bytes | sha256 | 結果 |
 |---|---|---|---|---|---|---|
-| [NHI_Diarrhea.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_Diarrhea.csv) | 2026-11-10T08:24:46Z | 2026-11-10T08:24:46Z | 200 | 8506552 | `ce47d12c36de0217d3f868b56e5672d252b855eb7fc93617eadefce3a728fc9f` | ok |
-| [NHI_EnteroviralInfection.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_EnteroviralInfection.csv) | 2026-11-10T08:24:48Z | 2026-11-10T08:24:48Z | 200 | 8366837 | `584a55353c76b42d049c18a2129fd909803f102bd6932b033df5306e9643ac58` | ok |
-| [NHI_Influenza_like_illness.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_Influenza_like_illness.csv) | 2026-11-10T08:24:49Z | 2026-11-10T08:24:49Z | 200 | 8493131 | `03dc918d94720ce812cd767158f89f61970a1f49a83573ca7b90adb6a995a425` | ok |
-| Weekly_Age_County_Gender_061.csv | — | 2026-11-10T08:24:49Z | 404 | — | `—` | failed: curl: (22) The requested URL returned error: 404 |
+| [NHI_Diarrhea.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_Diarrhea.csv) | 2026-11-26T15:41:04Z | 2026-11-26T15:41:04Z | 200 | 8536726 | `9826552b7e8229536a960a5e2fb0f2f44f6bbbab51bb0a5f95ea52974d0e39c6` | ok |
+| [NHI_EnteroviralInfection.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_EnteroviralInfection.csv) | 2026-11-26T15:41:06Z | 2026-11-26T15:41:06Z | 200 | 8396563 | `5da100533eac4872434c9b07911da50d08896be98aaf8df0bf7f64c751993d30` | ok |
+| [NHI_Influenza_like_illness.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_Influenza_like_illness.csv) | 2026-11-26T15:41:07Z | 2026-11-26T15:41:07Z | 200 | 8523322 | `407c1fb76d91a44b7730baa62efc619171cea001c2fae3ba687870cee8d08152` | ok |
+| [Weekly_Age_County_Gender_061.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/Weekly_Age_County_Gender_061.csv) | 2026-11-26T15:41:08Z | 2026-11-26T15:41:08Z | 200 | 2367447 | `db453f21ff512b5c8a6017d96cfde03cfbea4b7128eb29fb8f7c747edd20171d` | ok |
