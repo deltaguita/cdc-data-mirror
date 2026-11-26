@@ -3,10 +3,11 @@
 set -euo pipefail
 cd "$(dirname "$(readlink -f "$0")")"
 
-./fetch.py
-
-# 先 pull 外部改的 code，讓資料 commit 建在新 code 之上
+# 先 pull 外部改的 code（必須在 fetch 之前：pull --rebase 要求工作樹乾淨），
+# 讓資料 commit 建在新 code 之上
 git pull --rebase origin main
+
+./fetch.py
 
 git add csv/ status.json MANIFEST.md README.md fetch.py update.sh
 if git diff --cached --quiet; then
