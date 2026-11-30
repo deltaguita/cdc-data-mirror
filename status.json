@@ -1,34 +1,34 @@
 {
   "NHI_Diarrhea.csv": {
-    "last_attempt_utc": "2026-11-29T21:30:08Z",
+    "last_attempt_utc": "2026-11-30T21:30:08Z",
     "last_http_status": 200,
-    "last_success_utc": "2026-11-29T21:30:08Z",
+    "last_success_utc": "2026-11-30T21:30:08Z",
     "result": "ok",
-    "bytes": 8536726,
-    "sha256": "9826552b7e8229536a960a5e2fb0f2f44f6bbbab51bb0a5f95ea52974d0e39c6"
+    "bytes": 8551730,
+    "sha256": "59e9612520325022cfacce4fbbcd75f92b8a7ea6b31e5520f3721a3f9e8e7f10"
   },
   "NHI_EnteroviralInfection.csv": {
-    "last_attempt_utc": "2026-11-29T21:30:10Z",
+    "last_attempt_utc": "2026-11-30T21:30:11Z",
     "last_http_status": 200,
-    "last_success_utc": "2026-11-29T21:30:10Z",
+    "last_success_utc": "2026-11-30T21:30:11Z",
     "result": "ok",
-    "bytes": 8396563,
-    "sha256": "5da100533eac4872434c9b07911da50d08896be98aaf8df0bf7f64c751993d30"
+    "bytes": 8411349,
+    "sha256": "770ee86e06dff0db6e946f101d4425ec654a3b090b6e94b6e59c9fd299a44277"
   },
   "NHI_Influenza_like_illness.csv": {
-    "last_attempt_utc": "2026-11-29T21:30:10Z",
+    "last_attempt_utc": "2026-11-30T21:30:12Z",
     "last_http_status": 200,
-    "last_success_utc": "2026-11-29T21:30:10Z",
+    "last_success_utc": "2026-11-30T21:30:12Z",
     "result": "ok",
-    "bytes": 8523322,
-    "sha256": "407c1fb76d91a44b7730baa62efc619171cea001c2fae3ba687870cee8d08152"
+    "bytes": 8538343,
+    "sha256": "1f5d583111f8ad589c6f94b81df6baa34d3eaa178c555610b24a26c448362e9e"
   },
   "Weekly_Age_County_Gender_061.csv": {
-    "last_attempt_utc": "2026-11-29T21:30:11Z",
+    "last_attempt_utc": "2026-11-30T21:30:13Z",
     "last_http_status": 200,
     "result": "ok",
-    "last_success_utc": "2026-11-29T21:30:11Z",
-    "bytes": 2367747,
-    "sha256": "a182cbf5883c5bfda4746351e8afacf40b11e5289b565791fa4e446ae7401d63"
+    "last_success_utc": "2026-11-30T21:30:13Z",
+    "bytes": 2367807,
+    "sha256": "4c818a413287e65159e54a54088d235331da9465fd3e5b2ddd6adf783d14d17c"
   }
 }
