@@ -4,7 +4,7 @@
 
 | 檔案 | 最後成功 (UTC) | 最後嘗試 (UTC) | HTTP | bytes | sha256 | 結果 |
 |---|---|---|---|---|---|---|
-| [NHI_Diarrhea.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_Diarrhea.csv) | 2026-11-30T21:30:08Z | 2026-11-30T21:30:08Z | 200 | 8551730 | `59e9612520325022cfacce4fbbcd75f92b8a7ea6b31e5520f3721a3f9e8e7f10` | ok |
-| [NHI_EnteroviralInfection.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_EnteroviralInfection.csv) | 2026-11-30T21:30:11Z | 2026-11-30T21:30:11Z | 200 | 8411349 | `770ee86e06dff0db6e946f101d4425ec654a3b090b6e94b6e59c9fd299a44277` | ok |
-| [NHI_Influenza_like_illness.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_Influenza_like_illness.csv) | 2026-11-30T21:30:12Z | 2026-11-30T21:30:12Z | 200 | 8538343 | `1f5d583111f8ad589c6f94b81df6baa34d3eaa178c555610b24a26c448362e9e` | ok |
-| [Weekly_Age_County_Gender_061.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/Weekly_Age_County_Gender_061.csv) | 2026-11-30T21:30:13Z | 2026-11-30T21:30:13Z | 200 | 2367807 | `4c818a413287e65159e54a54088d235331da9465fd3e5b2ddd6adf783d14d17c` | ok |
+| [NHI_Diarrhea.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_Diarrhea.csv) | 2026-12-01T21:30:08Z | 2026-12-01T21:30:08Z | 200 | 8551737 | `8a1ba6f5526ec1be006eb2242054170778958d069bc4f7930915267154b4f420` | ok |
+| [NHI_EnteroviralInfection.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_EnteroviralInfection.csv) | 2026-12-01T21:30:09Z | 2026-12-01T21:30:09Z | 200 | 8411354 | `f04b2c0d0d30690e3fc5d15ba037f7e6be5dbe911511a5d6d7ac0cabaa3928ab` | ok |
+| [NHI_Influenza_like_illness.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/NHI_Influenza_like_illness.csv) | 2026-12-01T21:30:10Z | 2026-12-01T21:30:10Z | 200 | 8538349 | `81318822f079ff4f4be7655746028bed20ba8d1a58153bc385824dd4f17224c5` | ok |
+| [Weekly_Age_County_Gender_061.csv](https://raw.githubusercontent.com/deltaguita/cdc-data-mirror/main/csv/Weekly_Age_County_Gender_061.csv) | 2026-12-01T21:30:11Z | 2026-12-01T21:30:11Z | 200 | 2367867 | `676289790a2d9be05a623dbb076f2e9ed699037470ab585b8923b65e0c34e836` | ok |
